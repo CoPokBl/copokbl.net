@@ -48,23 +48,49 @@ checkApi("serbleApiStatus", "https://api.serble.net/swagger/index.html");
 <template>
   <main>
     <div class="starter-template">
-      <h1>My Projects</h1>
-      <p class="lead">
-        Here are some projects that I have created. Most are open source and can be found on my GitHub.
-        Keep in mind that some of these projects are old and aren't maintained are not an accurate representation of my current skill level.
-        Feel free to check any of them out and submit a pull request if you want to contribute, or just try them out if you feel like it.
-      </p>
-
+      <div class="p-4 d-flex flex-row">
+        <div style="width:100%">
+          <h1>My Projects</h1>
+          <p class="lead">
+            Here are some projects that I have created. Most are open source and can be found on my GitHub.
+            Keep in mind that some of these projects are old and aren't maintained, as I can't maintain all of them at once.
+          </p>
+        </div>
+      </div>
     </div>
+    
+    <hr>
 
     <div class="container">
       <div class="row projects-container">
-        <project title="Serble API" link_name="GitHub" link="https://github.com/Serble/SerbleAPI" img_url="/projects/serble_logo.png">
+        <project title="Serble" link_name="Website" link="https://serble.net" img_url="/projects/serble_logo.png">
           <p>
-            Serble is my project where I make a tonne of services and online things. It is where I experiment with new things.
-            The API contains payment login with Stripe and an account system I made from scratch.
-            It's live at <a href="https://api.serble.net">api.serble.net</a> and is being used by <a href="https://serble.net">serble.net</a>
+            Serble is my project where I make a tonne of services and online things. It is where I experiment with new things as
+            well as make and host things that me and my friends use.
+            The API is the account system and core of all the Serble projects. Plenty of my projects are considered Serble components
+            and aren't listed here as there's too many, for those check out the <a href="https://serble.net">Serble Website</a>.
+            The API is live at <a href="https://api.serble.net">api.serble.net</a> and is being used by <a href="https://serble.net">serble.net</a>
             among other things. It is currently <b id="serbleApiStatus">Loading Server Status...</b>.
+            See <a href="https://status.serble.net">the status page</a> for a full server status summary.
+          </p>
+        </project>
+
+        <project title="Cat Machine" link_name="Website" link="https://catvm.dev" img_url="https://catvm.dev/favicon.svg">
+          <p>
+            Cat Machine is a project I made with a friend of mine. It's a imaginary CPU instruction set with a virtual machine that runs it, 
+            an assembly language and assembler, and higher level programming language written and designed from scratch called Catnip.
+            The VM has a serial protocol that allows you to build in integrations in a way that allows applications in the VM to communicate with the host,
+            this let's you create virtual hardware, it's how the rendering works, and there's even a VNIC that let's you link up other instances.
+            Instances can be set to run at a specific clock speed, and the whole VM is deterministic. Want to try writing some CatASM? Try
+            the <a href="https://catvm.dev/playground">website's playground</a>.
+          </p>
+        </project>
+
+        <project title="Minecraft Dotnet" link_name="GitHub" link="https://github.com/CoPokBl/MinecraftDotnet" img_url="/projects/mc.webp">
+          <p>
+            Minecraft Dotnet is a set of Minecraft protocol libraries for .NET. It supports packet serialisation and deserialisation so is usable
+            for both servers and clients. There's a library that lets you build up a server as a list of features so you can keep it without bloat.
+            It targets the latest version of Minecraft.
           </p>
         </project>
 

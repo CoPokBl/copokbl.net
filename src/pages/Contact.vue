@@ -1,4 +1,5 @@
-<script setup></script>
+<script setup>
+</script>
 
 <template>
   <h1>Contact</h1>
@@ -8,6 +9,7 @@
 
   <ul>
     <li>Email: <a href="mailto:copokbl@serble.net">copokbl@serble.net</a></li>
+    <li><a href="https://chat.serble.net">Serble Chat</a>: CoPokBl</li>
     <li>Discord: @copokbl</li>
   </ul>
 
